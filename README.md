@@ -27,7 +27,7 @@
 
 </div>
 <br/>
-
+<div align="center">
 [![Email me](https://img.shields.io/badge/WRITE_TO_ME-9C1600?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:jakirsks646@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9C1600,100:000000&height=110&section=footer" width="100%"/>
